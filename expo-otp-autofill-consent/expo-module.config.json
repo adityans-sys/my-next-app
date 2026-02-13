@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoOtpAutofillConsentModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.otpautofillconsent.ExpoOtpAutofillConsentModule"]
+  }
+}

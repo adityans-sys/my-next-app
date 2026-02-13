@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo-otp-autofill-consent": ["../src/index"],
+      "expo-otp-autofill-consent/*": ["../src/*"]
+    }
+  }
+}
