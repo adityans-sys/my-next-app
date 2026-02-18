@@ -1,15 +1,15 @@
 import { registerWebModule, NativeModule } from 'expo';
 
-import { ExpoOtpAutofillConsentModuleEvents } from './ExpoOtpAutofillConsent.types';
-
-class ExpoOtpAutofillConsentModule extends NativeModule<ExpoOtpAutofillConsentModuleEvents> {
-  PI = Math.PI;
-  async setValueAsync(value: string): Promise<void> {
-    this.emit('onChange', { value });
+// Mock implementation for web platform
+class ExpoOtpAutofillConsentWebModule extends NativeModule {
+  startSmsUserConsent(senderPhoneNumber?: string): Promise<void> {
+    // Web implementation - SMS User Consent is not available on web
+    return Promise.resolve();
   }
-  hello() {
-    return 'Hello world! 👋';
+
+  removeSmsListener(): void {
+    // No-op on web
   }
 }
 
-export default registerWebModule(ExpoOtpAutofillConsentModule, 'ExpoOtpAutofillConsentModule');
+export default registerWebModule(ExpoOtpAutofillConsentWebModule, 'ExpoOtpAutofillConsentModule');
