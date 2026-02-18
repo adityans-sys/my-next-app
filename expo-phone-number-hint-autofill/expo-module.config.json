@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoPhoneNumberHintAutofillModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.phonenumberhintautofill.ExpoPhoneNumberHintAutofillModule"]
+  }
+}
